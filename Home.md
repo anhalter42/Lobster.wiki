@@ -9,6 +9,7 @@ Version 0.1
 - Sammelobjekte
 - Menü mit Punktetafel
 - Sounds
+
 Version 0.2
 - geplant: neue Kamerasteuerung, 
 - Erweiterung Labyrinthgenerator: Aufgänge
