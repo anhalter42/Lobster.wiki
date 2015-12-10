@@ -11,6 +11,9 @@ Version 0.1
 - Sounds
 
 Version 0.2
-- geplant: neue Kamerasteuerung, 
-- Erweiterung Labyrinthgenerator: Aufgänge
+- geplant: neue Kamerasteuerung, integration eines Dungeonthemes
 - Bugfixing
+
+Version 0.3
+- grafische Verbesserung
+- Erweiterung Labyrinthgenerator: Aufgänge
