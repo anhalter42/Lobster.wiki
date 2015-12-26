@@ -26,9 +26,14 @@ Dieses Gelegenheitsspiel mit leichter Zugänglichkeit und möglichst schnellem E
 - das Labyrinth mit Wand wo Stein drauf gezeichnet ist
 - davor findet er einen Splitter
 - wie kommt er nun wieder in seine Welt zurück
+- muss die Splitter des Steins finden
 
 ## Labyrinth Beschreibung
 - Breite, Tiefe und Höhe (vorerst 1)
+- benötigte Punkte zum Aktivieren des Ausgangs
+- Anzahl Splitter
+- Zeitbegrenzung bis notwendige Punkte gesammelt sein müssen
+- Zeitbegrenzung bis zum Ausgang
 - Wände
  - top
  - bottom
