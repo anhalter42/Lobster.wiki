@@ -30,11 +30,11 @@ Dieses Gelegenheitsspiel mit leichter Zugänglichkeit und möglichst schnellem E
 ## Labyrinth Beschreibung
 - Breite, Tiefe und Höhe (vorerst 1)
 - Wände
--- top
--- bottom
--- left
--- right
--- forward
--- bottom
--- properties in cell
--- properties for 6 walls
+ - top
+ - bottom
+ - left
+ - right
+ - forward
+ - bottom
+ - properties in cell
+ - properties for 6 walls
