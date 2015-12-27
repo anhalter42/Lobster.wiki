@@ -16,7 +16,19 @@ Dieses Gelegenheitsspiel mit leichter Zugänglichkeit und möglichst schnellem E
 
 ##Version 0.3
 - grafische Verbesserung
+- Spielmenü integriert: Auswahl von Leveltypen
+- Erweiterung Labyrinthgenerator: Tore, Gems und Items
+
+##Version 0.4
+- Beleuchtung und Atmosphäre: Fackeln, Nebel, Spinnenweben
+- Sounds: Bewegung, Atmosphäre, Hintergrundmusik
 - Erweiterung Labyrinthgenerator: Aufgänge
+
+##Version 0.5
+- Erweiterung Labyrinthgenerator: Zerstörbare Wände
+
+##Version 0.6
+- Spielfigur: neue Bewegungen
 
 ##Story
 - alter Mann läuft am Strand
@@ -27,6 +39,8 @@ Dieses Gelegenheitsspiel mit leichter Zugänglichkeit und möglichst schnellem E
 - davor findet er einen Splitter
 - wie kommt er nun wieder in seine Welt zurück
 - muss die Splitter des Steins finden
+HD: passt noch zum Mehrspielermodus später?
+HD: Vielleicht hat jeder Splitter eine bestimmte Macht.
 
 ## Labyrinth Beschreibung
 - Breite, Tiefe und Höhe (vorerst 1)
