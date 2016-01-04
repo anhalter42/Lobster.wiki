@@ -40,6 +40,14 @@ Wandbereiche können in einer konkreten Zelle nur genau eine Prefab haben.
 Wandzellenbereiche sind `left, right, top, bottom, forward, backward`.
 
 Besondere Bereiche sind `score, exit, wayPoints`.
+Der Score Bereich definiert die einsammelbaren Punkte innerhalb der Zelle. 
+
+    score			GemScore1;0;false;1;0
+
+Hier muss immer nach dem Prefab-Namen (hier `GemScore1`) die Werte 0 und false gesetzt werden.
+Danach definiert der nächste Wert die Punktezahl (hier 1) und der nächste Wert (hier 0) die zusätzlichen Leben.
+
+Der Exit Bereich definiert wie der Labyrinth Ausgang aussehen soll. Auch hier können Wahrscheinlichkeiten angegeben werden um verschiedene Exits nutzen zu können.
 
 Zusätzlich gibt es die Property Bereiche. Jeweils für die Wände und einmal für die Zelle allgemein.
 Die Bereich sind: `topProps,bottomProps,leftProps,rightProps,forwardProps,backwardProps` und der allgemein Bereich `props`.
@@ -47,6 +55,7 @@ Das zuordnen einer Prefab kann hier ebenfalls mit einer Wahrscheinlichkeit verse
 
     leftProps		Prop_Torch_R-;5;true
 
+Hier: Setze and der linken Wand mit Wahrscheinlichkeit von 5% eine Fackel.
 
 ## Level Settings
 
