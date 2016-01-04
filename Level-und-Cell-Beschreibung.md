@@ -23,12 +23,18 @@ Dazu werden Prefabs (Schablonen) benutzt die sich im Ordner Resources/Prefabs li
 Der # leitet eine Beschreibung ein und gibt ihr einen Namen. Dieser Name wird dann im Level benutzt um auf diese Beschreibung zu verweisen. Eine Cell Beschreibung kann also für verschiedene Level benutzt werden.
 Die Anweisung `Package=` verweist darauf, das alle folgenden Prefab-Namen im Ordner `Resources/Prefabs/<Name hinter Package>` zu finden sind. Falls nicht wird zusätzlich auch direkt in `Resources/Prefabs` geschaut.
 Die Prefabs können zu Bereichen der Zelle zugeordnet werden.
+
     left			Wall_R-
+
 Hier wird die Prefab `Wall_R-` an den linken Wandzellenbereich zugeordnet. Es können viele Prefabs zugeordnet werden. Eine weitere Zuordnung geschieht einfach mit:
+
     left			Wall_Zusatz_R-
+
 Damit werden beide Prefabs zugeordnet und einfach per Zufall im Wandzellenbereich genutzt. Möchte man das Zufallsverhältnis beeinflussen, so kann hinter dem Prefab-Namen mit Semikolon getrennt die Wahrscheinlichkeit in Prozent 0-100 angegeben werden.
+
     left			Wall_R-;90
     left			Wall_Zusatz_R-;10
+
 Hier wird häufig `Wall_R-` genutzt und seltener `Wall_Zusatz_R-`.
 Wandbereiche können in einer konkreten Zelle nur genau eine Prefab haben.
 Wandzellenbereiche sind `left, right, top, bottom, forward, backward`.
@@ -38,6 +44,7 @@ Besondere Bereiche sind `score, exit, wayPoints`.
 Zusätzlich gibt es die Property Bereiche. Jeweils für die Wände und einmal für die Zelle allgemein.
 Die Bereich sind: `topProps,bottomProps,leftProps,rightProps,forwardProps,backwardProps` und der allgemein Bereich `props`.
 Das zuordnen einer Prefab kann hier ebenfalls mit einer Wahrscheinlichkeit versehen werden. Da die zusätzlichen Dinge z.B. eine Wandfackel davon abhängig sind ob eine Wand in dem Bereich gesetzt wurde kann dies hinter der Wahrscheinlichkeit definiert werden:
+
     leftProps		Prop_Torch_R-;5;true
 
 
