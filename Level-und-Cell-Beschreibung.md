@@ -76,8 +76,10 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     scoreForExit	20
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
-Die Anweisung `prefabs` definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
-`mazeWidth, mazeHeight, mazeDepth` legen die Größe des Labyrinths fest. Hinweis: Aktuell sollte nur eine Höhe von 1 genutzt werden. Das Labyrinth wird zwar entspr. groß generiert, aber es gibt noch keine Möglichkeit zwischen den Ebenen zu wechseln.
+Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
+`mazeWidth, mazeHeight, mazeDepth` (int) legen die Größe des Labyrinths fest. Hinweis: Aktuell sollte nur eine Höhe von 1 genutzt werden. Das Labyrinth wird zwar entspr. groß generiert, aber es gibt noch keine Möglichkeit zwischen den Ebenen zu wechseln.
 
-`breakWalls` definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
-`scoreForExit`definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
+`breakWalls` (int) definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
+`scoreForExit` (int) definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
+`maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
+`dayLight` (float) definiert die Helligkeit.
