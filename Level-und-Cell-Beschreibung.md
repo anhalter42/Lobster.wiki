@@ -83,3 +83,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `scoreForExit` (int) definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
 `maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
 `dayLight` (float) definiert die Helligkeit.
+`dayLightColor` (Color) definiert die Lichtfarbe (0.9,0.7,0.5).
