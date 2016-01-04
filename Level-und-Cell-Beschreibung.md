@@ -20,7 +20,7 @@ Dazu werden Prefabs (Schablonen) benutzt die sich im Ordner Resources/Prefabs li
     wayPoints		WayPoint_B+;100;true;4
     wayPoints		WayPoint_B-;100;true;5
 
-Der # leitet eine Beschreibung ein und gibt ihr einen Namen. Dieser Name wird dann im Level benutzt um auf diese Beschreibung zu verweisen. Eine Cell Beschreibung kann also für verschiedene Level benutzt werden.
+Der `#` leitet eine Beschreibung ein und gibt ihr einen Namen. Dieser Name wird dann im Level benutzt um auf diese Beschreibung zu verweisen. Eine Cell Beschreibung kann also für verschiedene Level benutzt werden.
 Die Anweisung `Package=` verweist darauf, das alle folgenden Prefab-Namen im Ordner `Resources/Prefabs/<Name hinter Package>` zu finden sind. Falls nicht wird zusätzlich auch direkt in `Resources/Prefabs` geschaut.
 Die Prefabs können zu Bereichen der Zelle zugeordnet werden.
 
@@ -57,6 +57,22 @@ Das zuordnen einer Prefab kann hier ebenfalls mit einer Wahrscheinlichkeit verse
 
 Hier: Setze and der linken Wand mit Wahrscheinlichkeit von 5% eine Fackel.
 
+Zusammenfassung:
+    Zellbereichsname    PrefabName;Wahrscheinlichkeit_in_%;Wand_notwendig;Anzahl_Punkte;Anzahl_Leben
+
 ## Level Settings
 
 Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
+
+    #Tutorial 1
+    //Ganz einfach geht es los
+    prefabs	SimpleCactusRocks
+    mazeWidth	5
+    mazeHeight	1
+    mazeDepth	5
+    breakWalls	0
+    scoreForExit	20
+
+Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
+Die Anweisung `prefabs` definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
+`mazeWidth, mazeHeight, mazeDepth` legen die Größe des Labyrinths fest.
