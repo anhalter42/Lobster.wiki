@@ -43,6 +43,9 @@ HD: passt noch zum Mehrspielermodus später?
 HD: Vielleicht hat jeder Splitter eine bestimmte Macht.
 
 ## Labyrinth Beschreibung
+
+[Level und Cell Beschreibung]
+
 - Breite, Tiefe und Höhe (vorerst 1)
 - benötigte Punkte zum Aktivieren des Ausgangs
 - Anzahl Splitter
