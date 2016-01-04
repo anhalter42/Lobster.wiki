@@ -58,7 +58,9 @@ Das zuordnen einer Prefab kann hier ebenfalls mit einer Wahrscheinlichkeit verse
 Hier: Setze and der linken Wand mit Wahrscheinlichkeit von 5% eine Fackel.
 
 Zusammenfassung:
+
     Zellbereichsname    PrefabName;Wahrscheinlichkeit_in_%;Wand_notwendig;Anzahl_Punkte;Anzahl_Leben
+    string    string;int;bool;int;int
 
 ## Level Settings
 
@@ -75,4 +77,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
-`mazeWidth, mazeHeight, mazeDepth` legen die Größe des Labyrinths fest.
+`mazeWidth, mazeHeight, mazeDepth` legen die Größe des Labyrinths fest. Hinweis: Aktuell sollte nur eine Höhe von 1 genutzt werden. Das Labyrinth wird zwar entspr. groß generiert, aber es gibt noch keine Möglichkeit zwischen den Ebenen zu wechseln.
+
+`breakWalls` definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
+`scoreForExit`definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
