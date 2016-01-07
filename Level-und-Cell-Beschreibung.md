@@ -62,6 +62,20 @@ Zusammenfassung:
     Zellbereichsname    PrefabName;Wahrscheinlichkeit_in_%;Wand_notwendig;Anzahl_Punkte;Anzahl_Leben
     string    string;int;bool;int;int
 
+### Audio Bereich
+
+    audioScore         GlassHitScroll6;1
+    audioScore         GlassHitScroll6;5
+    audioScoreReached  Ta Da
+    audioLiveLost
+    audioLiveAdded
+    audioDamageSmall
+    audioDamageMedium
+    audioDamageBig
+    audioGameOver
+
+`audioScore` kann mehrfach je Scorewert aufgeführt werden. Der Scorewert wird mit Semikolon hinter dem AudioClip Namen angegeben. Es wird beim Aufsammeln der am nähesten liegende genommen.
+
 ## Level Settings
 
 Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
@@ -74,6 +88,9 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     mazeDepth	5
     breakWalls	0
     scoreForExit	20
+    maxTime     0
+    dayLight    0.75
+    dayLightColor  255,244,214
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
@@ -83,4 +100,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `scoreForExit` (int) definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
 `maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
 `dayLight` (float) definiert die Helligkeit.
-`dayLightColor` (Color) definiert die Lichtfarbe (0.9,0.7,0.5).
+`dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
