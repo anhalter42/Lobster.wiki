@@ -13,3 +13,14 @@ Hiermit wird definiert was die Prefab in der Zelle bedeutet und von welchen ande
 `forbiddenTags` sind Tags die auf keinen Fall in der Zelle sein dürfen.
 
 Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags `Left,Right,Top,Bottom,Forward,Backward`. Sie sind gesetzt wenn die jeweilige Wand gesetzt ist. Eine Wandprefab muss also nicht notwendiger weise diese Tags in `ownTags` enthalten.
+
+### Tags
+
+    Left             Wand links gesetzt
+    Right            Wand rechts gesetzt
+    Top              Wand oben gesetzt
+    Bottom           Wand unten gesetzt
+    Forward          Wand vorne gesetzt
+    Backward         Wand hinten gesetzt
+    innerCell        innerer Zellenbereich wird ausgenutzt
+
