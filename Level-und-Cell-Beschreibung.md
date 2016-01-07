@@ -73,6 +73,9 @@ Zusammenfassung:
     audioDamageMedium
     audioDamageBig
     audioGameOver
+    audioHealthSmall
+    audioHealthMedium
+    audioHealthBig
 
 `audioScore` kann mehrfach je Scorewert aufgeführt werden. Der Scorewert wird mit Semikolon hinter dem AudioClip Namen angegeben. Es wird beim Aufsammeln der am nähesten liegende genommen.
 
