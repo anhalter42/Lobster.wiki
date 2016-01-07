@@ -64,6 +64,8 @@ Zusammenfassung:
 
 ### Audio Bereich
 
+Die AudioClips sollten Ordner `Resources/Audio/<Name hinter Package>` oder direkt in `Resources/Audio` liegen
+
     audioScore         GlassHitScroll6;1
     audioScore         GlassHitScroll6;5
     audioScoreReached  Ta Da
@@ -76,6 +78,8 @@ Zusammenfassung:
     audioHealthSmall
     audioHealthMedium
     audioHealthBig
+    audioBackgroundPause
+    audioBackgroundMusic
 
 `audioScore` kann mehrfach je Scorewert aufgeführt werden. Der Scorewert wird mit Semikolon hinter dem AudioClip Namen angegeben. Es wird beim Aufsammeln der am nähesten liegende genommen.
 
