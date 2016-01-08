@@ -105,6 +105,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     audioBackgroundPause
     audioBackgroundMusic
     audioBackgroundLevelEnd
+    groundColor 255,255,255
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
@@ -117,3 +118,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `dayLight` (float) definiert die Helligkeit.
 `dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
 `audioBackgroundPause`, `audioBackgroundMusic` und `audioBackgroundLevelEnd` übersteuern die audio Einstellung aus den Cell Beschreibungen.
+`groundColor` (Color) definiert die Farbe hinter/unter dem Labyrinth (Außen)
