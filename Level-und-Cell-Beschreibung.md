@@ -82,6 +82,7 @@ Die AudioClips sollten Ordner `Resources/Audio/<Name hinter Package>` oder direk
     audioHealthBig
     audioBackgroundPause
     audioBackgroundMusic
+    audioBackgroundLevelEnd
 
 `audioScore` kann mehrfach je Scorewert aufgeführt werden. Der Scorewert wird mit Semikolon hinter dem AudioClip Namen angegeben. Es wird beim Aufsammeln der am nähesten liegende genommen.
 
@@ -103,6 +104,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     dayLightColor  255,244,214
     audioBackgroundPause
     audioBackgroundMusic
+    audioBackgroundLevelEnd
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
@@ -114,4 +116,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
 `dayLight` (float) definiert die Helligkeit.
 `dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
-`audioBackgroundPause` und `audioBackgroundMusic` übersteuern die audio Einstellung aus den Cell Beschreibungen.
+`audioBackgroundPause`, `audioBackgroundMusic` und `audioBackgroundLevelEnd` übersteuern die audio Einstellung aus den Cell Beschreibungen.
