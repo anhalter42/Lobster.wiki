@@ -7,6 +7,7 @@ Dazu werden Prefabs (Schablonen) benutzt die sich im Ordner Resources/Prefabs li
 
     #Simple
     Package=Dungeon
+    world	Dungeon
     top				Ceiling
     bottom			Floor
     left			Wall_R-
@@ -22,6 +23,7 @@ Dazu werden Prefabs (Schablonen) benutzt die sich im Ordner Resources/Prefabs li
 
 Der `#` leitet eine Beschreibung ein und gibt ihr einen Namen. Dieser Name wird dann im Level benutzt um auf diese Beschreibung zu verweisen. Eine Cell Beschreibung kann also für verschiedene Level benutzt werden.
 Die Anweisung `Package=` verweist darauf, das alle folgenden Prefab-Namen im Ordner `Resources/Prefabs/<Name hinter Package>` zu finden sind. Falls nicht wird zusätzlich auch direkt in `Resources/Prefabs` geschaut.
+`world` ordnet die Beschreibung zu einer Welt zu. Dies kann im Level Setting übersteuert werden.
 Die Prefabs können zu Bereichen der Zelle zugeordnet werden.
 
     left			Wall_R-
@@ -89,6 +91,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
 
     #Tutorial 1
     //Ganz einfach geht es los
+    world	Tutorial
     prefabs	SimpleCactusRocks
     mazeWidth	5
     mazeHeight	1
@@ -98,9 +101,12 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     maxTime     0
     dayLight    0.75
     dayLightColor  255,244,214
+    audioBackgroundPause
+    audioBackgroundMusic
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
+`world` ordnet den Level zu einer Welt zu. Die Welt kann auch aus der Cell Beschreibung kommen. Level Settings übersteuern das aber.
 `mazeWidth, mazeHeight, mazeDepth` (int) legen die Größe des Labyrinths fest. Hinweis: Aktuell sollte nur eine Höhe von 1 genutzt werden. Das Labyrinth wird zwar entspr. groß generiert, aber es gibt noch keine Möglichkeit zwischen den Ebenen zu wechseln.
 
 `breakWalls` (int) definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
@@ -108,3 +114,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
 `dayLight` (float) definiert die Helligkeit.
 `dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
+`audioBackgroundPause` und `audioBackgroundMusic` übersteuern die audio Einstellung aus den Cell Beschreibungen.
