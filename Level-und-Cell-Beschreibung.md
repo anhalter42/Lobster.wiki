@@ -106,6 +106,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     audioBackgroundMusic
     audioBackgroundLevelEnd
     groundColor 255,255,255
+    groundTexture Sand_Tiling
 
 Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
