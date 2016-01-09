@@ -119,3 +119,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
 `audioBackgroundPause`, `audioBackgroundMusic` und `audioBackgroundLevelEnd` übersteuern die audio Einstellung aus den Cell Beschreibungen.
 `groundColor` (Color) definiert die Farbe hinter/unter dem Labyrinth (Außen)
+`groundTexture` (string) Name der Texture für den Außenbereich
