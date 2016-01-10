@@ -113,11 +113,13 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 `world` ordnet den Level zu einer Welt zu. Die Welt kann auch aus der Cell Beschreibung kommen. Level Settings übersteuern das aber.
 `mazeWidth, mazeHeight, mazeDepth` (int) legen die Größe des Labyrinths fest. Hinweis: Aktuell sollte nur eine Höhe von 1 genutzt werden. Das Labyrinth wird zwar entspr. groß generiert, aber es gibt noch keine Möglichkeit zwischen den Ebenen zu wechseln.
 
-`breakWalls` (int) definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
-`scoreForExit` (int) definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
-`maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
-`dayLight` (float) definiert die Helligkeit.
-`dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
-`audioBackgroundPause`, `audioBackgroundMusic` und `audioBackgroundLevelEnd` übersteuern die audio Einstellung aus den Cell Beschreibungen.
-`groundColor` (Color) definiert die Farbe hinter/unter dem Labyrinth (Außen)
-`groundTexture` (string) Name der Texture für den Außenbereich
+* `breakWalls` (int) definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
+* `scoreForExit` (int) definiert wieviele Punkte gesammelt werden müssen bis der Ausgang erscheint/aktiviert wird.
+* `maxTime` (int) definiert die maximale Zeit bis die notwendigen Punkte für den Ausgang gesammelt werden.
+* `dayLight` (float) definiert die Helligkeit.
+* `dayLightColor` (Color) definiert die Lichtfarbe (red,green,blue).
+* `audioBackgroundPause`, `audioBackgroundMusic` und `audioBackgroundLevelEnd` übersteuern die audio Einstellung aus den Cell Beschreibungen.
+* `groundColor` (Color) definiert die Farbe hinter/unter dem Labyrinth (Außen)
+* `groundTexture` (string) Name der Texture für den Außenbereich
+* `scoreBonusFactor` (float) Faktor für zusätzliche gesammelte Punkte (mehr als scoreForExit)
+* `scoreTimeBonusFactor` (float) Faktor für die Punkte die man vor der maximalen Level Zeit bekommt (maxTime - time)
