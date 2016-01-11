@@ -47,3 +47,7 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags `L
 Bedingungen nur für Wandprefabs.
 Mit `deleteOpositeWall` kann man ansagen, das wenn diese Wandprefab gesetzt wird, die Wand in der gegenüber liegenden Zelle nicht gesetzt werden soll. zum Bsp. bei Gitterwänden, hier würde sonst ein Gitter und eine normale Wand gesetzt. Da macht das Gitter eigentlich wenig Sinn.
 
+## Activator
+
+Diese Komponente dient zum Auslösen einer Änderung der Prefab. Z.B. das Öffnen einer Tür. Das Entzünden einer Fackel usw.. Das Auslösende Element kann ein TriggerEnter oder TriggerLeave sein. So kann man einen Collider mit "Is Trigger" angehakt am Gameobjekt definieren und entspr. positionieren. Geht der Spieler in den Colliderbereich wird das entspr. Ereignis ausgelöst. Der Activator kann das auf zwei Arten tun. Ist ein Animator am Gameobject so wird der der Trigger "Activate" ausgelöst und damit die entspr. Transition/Animation angestoßen. Die zweite Art ist einfacher. Gibt es ein Kindobjekt (Child) am Prefab mit dem Namen "Activate" so wird dieses aktiviert bzw. deaktiviert. Hat man z.B. ein Point Light in der Prefab mit dem Namen "Activate" und es ist in der Prefab ausgeschaltet, so wird es nun angeschaltet.
+
