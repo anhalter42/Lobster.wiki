@@ -1,3 +1,17 @@
+#  Prefabs für Zellen bauen
+## Arten von Prefabs
+
+Es gibt ein großen Unterschied bei Prefabs. Jene Prefabs welche für Wände sind und jene die Zusätze und Ergänzungen darstellen.
+Es gibt 6 Wandarten (ausgehend davon, das man in der Mitte der Zelle steht):
+* Top (Ceiling) - Decke
+* Bottom (Floor) - Fußboden
+* Left (R-) - linke Wand (in Richtung minus X Bereich)
+* Right (R+) - rechte Wand (in Richtung plus X Bereich)
+* Forward (B+) - vordere Wand (in Richtung plus Z Bereich)
+* Backward (B-) - hintere Wand (in Richtung minus Z Bereich)
+
+Bei den Ergänzungsprefabs kann man noch ein wesentliches Merkmal feststellen. Ergänzungen, die davon abhängig sind das eine Wand bzw. bestimmte Wände vorhanden sind oder eben genau nicht vorhanden sind und solche die unabhängig von Wänden sind. Diese Abhängigkeit kann man durch das Tag-System definieren.
+
 # Components an Prefabs
 
 ## PrefabModifier
@@ -5,7 +19,7 @@
 Hiermit kann die Instanz der Prefab nachträglich modifiziert werden.
 Position, Rotation und Scaling.
 
-## PrefabConditions
+## PrefabConditions (Tag-System)
 
 Hiermit wird definiert was die Prefab in der Zelle bedeutet und von welchen anderen Faktoren die Prefab abhängt. Die wird mittels Tags erreicht.
 `ownTags` definiert welche Tags durch diese Prefab gesetzt werden.
@@ -32,5 +46,4 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags `L
 
 Bedingungen nur für Wandprefabs.
 Mit `deleteOpositeWall` kann man ansagen, das wenn diese Wandprefab gesetzt wird, die Wand in der gegenüber liegenden Zelle nicht gesetzt werden soll. zum Bsp. bei Gitterwänden, hier würde sonst ein Gitter und eine normale Wand gesetzt. Da macht das Gitter eigentlich wenig Sinn.
-
 
