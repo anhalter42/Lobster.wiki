@@ -128,7 +128,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 
     GGGGGGGGGGGGGGGGGG
     GGGGGWWWWWWWWGGGGG
-    GGGGGW      WGGGGG
+    GGGGGWE     WGGGGG
     GGGGGW B    DGGGGG
     GGGGGWT     WGGGGG
     GGGGGWWWWWWWWGGGGG
@@ -139,3 +139,4 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `D` a Door
 * `B` a Boss
 * `T` a Treasure Chest
+* `E` the Exit
