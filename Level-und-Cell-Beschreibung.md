@@ -123,3 +123,18 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `groundTexture` (string) Name der Texture für den Außenbereich
 * `scoreBonusFactor` (float) Faktor für zusätzliche gesammelte Punkte (mehr als scoreForExit)
 * `scoreTimeBonusFactor` (float) Faktor für die Punkte die man vor der maximalen Level Zeit bekommt (maxTime - time)
+
+### Level Map
+
+    GGGGGGGGGGGGGGGGGG
+    GGGGGWWWWWWWWGGGGG
+    GGGGGW      WGGGGG
+    GGGGGW B    DGGGGG
+    GGGGGW      WGGGGG
+    GGGGGWWWWWWWWGGGGG
+    GGGGGGGGGGGGGGGGGG
+
+* `G` generate something
+* `W` a Wall
+* `D` a Door
+* `B` a Boss
