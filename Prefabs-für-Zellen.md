@@ -41,6 +41,11 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags `L
     rightBottom      an der rechten Wand der Bereich am Boden
     forwardBottom    an der vorderen Wand der Bereich am Boden
     backwardBottom   an der hinteren Wand der Bereich am Boden
+    leftArch         Torbogen links
+    rightArch        Torbogen rechts
+    forwardArch      Torbogen vorne
+    backwardArch     Torbogen hinten
+    Door             Tür
 
 ## PrefabWallConditions
 
