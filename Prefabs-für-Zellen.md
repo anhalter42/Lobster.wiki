@@ -59,3 +59,10 @@ Zusätzlich hat der Activator eine Liste `Behaviours`. Alle Behaviours werden en
 Man kann auch eine Methode des `LevelController`s aufrufen. Dazu nutzt man die Attribute `Level Controller Method` und `Level Controller Method Delay` für ein verzögertes Starten. Z.B. wird beim Exit dort `PlayerHasExitReached` angegeben.
 
 Hinweis: Da die Zellen zur Optimierung des Levels ggf. deaktiviert werden, muss der letzte Zustand beim aktivieren der Zelle wieder hergestellt werden. Wenn eine Animation "Activate" lief und diese langsam oder Ton abspielte, so sollte man einen Trigger "RestoreActivate" mit entspr. Animation versehen, der den Endzustand der Activate Animation darstellt.
+
+## PrefabVariation
+
+Man kann innerhalb einer Prefab reaktivierte Objekte und Behaviours haben. Um davon "Zufällig" welche zu aktivieren, kann man PrefabVariation nutzen. Bsp. Man hat eine Truhe in welcher verschiedene Sachen sein können. Da man aber nicht für jede Kombination eine Prefab bauen möchte kann man einfache die Objekte deaktiviert in die Prefab packen und dann mit PrefabVariation es aussuchen lassen beim Verwenden der Prefab.
+Mit `Mode` kann gesteuert werden was mit den Objekten gemacht werden soll und wie viele gesteuert werden sollen. 
+`Behaviours` ist die Liste der Behaviours die gesteuert werden sollen. 
+`Objects` ist die Liste der Objekte die gesteuert werden sollen.
