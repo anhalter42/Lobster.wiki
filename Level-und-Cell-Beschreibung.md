@@ -83,8 +83,15 @@ Die AudioClips sollten Ordner `Resources/Audio/<Name hinter Package>` oder direk
     audioBackgroundPause
     audioBackgroundMusic
     audioBackgroundLevelEnd
+    audioItem         GreenKey;key1;key4;key2
 
 `audioScore` kann mehrfach je Scorewert aufgeführt werden. Der Scorewert wird mit Semikolon hinter dem AudioClip Namen angegeben. Es wird beim Aufsammeln der am nähesten liegende genommen.
+
+Mit `audioItem` werden Töne zu Inventarsachen zugeordnet. Die Parameter sind:
+
+    audioItem         <InventarType>;<Audio_Bekommen>;<Audio_Nutzen>;<Audio_Ablegen>
+
+Der InventarType ist der Name des Inventars z.B. `GreenKey`. Die Namen der 3 Audios für "Spieler hat das Ding bekommen", "Spieler benutzt das Ding" und "Spieler legt das Ding wieder ab".
 
 ## Level Settings
 
