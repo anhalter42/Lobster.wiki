@@ -102,6 +102,8 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     maxTime     0
     dayLight    0.75
     dayLightColor  255,244,214
+    ambientLightColor 77,77,77
+    ambientLight      0.75
     audioBackgroundPause
     audioBackgroundMusic
     audioBackgroundLevelEnd
