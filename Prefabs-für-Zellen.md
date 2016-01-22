@@ -36,6 +36,12 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags f√
     Bottom           Wand unten gesetzt
     Forward          Wand vorne gesetzt
     Backward         Wand hinten gesetzt
+    NoLeft           Wand links gesetzt
+    NoRight          Wand rechts nicht gesetzt
+    NoTop            Wand oben nicht gesetzt
+    NoBottom         Wand unten nicht gesetzt
+    NoForward        Wand vorne nicht gesetzt
+    NoBackward       Wand hinten nicht gesetzt
     innerCell        innerer Zellenbereich wird ausgenutzt
     leftBottom       an der linken Wand der Bereich am Boden
     rightBottom      an der rechten Wand der Bereich am Boden
