@@ -83,6 +83,8 @@ Die AudioClips sollten Ordner `Resources/Audio/<Name hinter Package>` oder direk
     audioBackgroundPause
     audioBackgroundMusic
     audioBackgroundLevelEnd
+    audioBackgroundLevelStart
+    audioBackgroundLevelExitOpen
     audioItem         GreenKey;key1;key4;key2
 
 `audioScore` kann mehrfach je Scorewert aufgeführt werden. Der Scorewert wird mit Semikolon hinter dem AudioClip Namen angegeben. Es wird beim Aufsammeln der am nähesten liegende genommen.
@@ -114,6 +116,8 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     audioBackgroundPause
     audioBackgroundMusic
     audioBackgroundLevelEnd
+    audioBackgroundLevelStart
+    audioBackgroundLevelExitOpen
     groundColor 255,255,255
     groundTexture Sand_Tiling
 
