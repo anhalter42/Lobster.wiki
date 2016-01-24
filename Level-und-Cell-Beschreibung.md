@@ -106,9 +106,13 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     mazeWidth	5
     mazeHeight	1
     mazeDepth	5
+    playerStart	1,0,1
+    exitPos	4,0,4
     breakWalls	0
     scoreForExit	20
-    maxTime     0
+    maxTime	0
+    directCell	3,0,3;Left;Forward;Right;false
+    directPrefab	ChestGreen_B+;3,0,3
     dayLight    0.75
     dayLightColor  255,244,214
     ambientLightColor 77,77,77
@@ -136,6 +140,10 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `groundTexture` (string) Name der Texture für den Außenbereich
 * `scoreBonusFactor` (float) Faktor für zusätzliche gesammelte Punkte (mehr als scoreForExit)
 * `scoreTimeBonusFactor` (float) Faktor für die Punkte die man vor der maximalen Level Zeit bekommt (maxTime - time)
+* `playerStart`
+* `exitPos`
+* `directCell`
+* `directPrefab`
 
 ### Level Map
 
