@@ -14,7 +14,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     breakWalls	0
     scoreForExit	20
     maxTime	0
-    directCell	3,0,3;Left;Forward;Right;false
+    directCell	3,0,3;Left,Forward,Right;false
     directPrefab	ChestGreen_B+;3,0,3
     dayLight    0.75
     dayLightColor  255,244,214
@@ -45,7 +45,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `scoreTimeBonusFactor` (float) Faktor für die Punkte die man vor der maximalen Level Zeit bekommt (maxTime - time)
 * `playerStart` (MazePoint) Position wo der Spieler starten soll (mit 0 beginnend), falls nicht angegeben wird eine zufällige Position gewählt
 * `exitPos` (MazePoint) Position an der der Ausgang entstehen soll (mit 0 beginnend), falls nicht angegeben wird eine zufällige Position gewählt
-* `directCell` (MazePoint);[Tags];(bool) setzen bzw. löschen von Wänden an konkreter Position, markieren als nicht zu generieren durch Lobster (purer Labyrinthgenerator)
+* `directCell` (MazePoint);[Tags];(bool) setzen bzw. löschen von Wänden an konkreter Position, markieren als nicht zu generieren durch Lobster (purer Labyrinth Generator). Tags können die Tags wie bei Prefabs sein (Left, Right,...).
 * `directPrefab` 
 
 ### Level Map
