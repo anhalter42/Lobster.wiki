@@ -43,10 +43,10 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `groundTexture` (string) Name der Texture für den Außenbereich
 * `scoreBonusFactor` (float) Faktor für zusätzliche gesammelte Punkte (mehr als scoreForExit)
 * `scoreTimeBonusFactor` (float) Faktor für die Punkte die man vor der maximalen Level Zeit bekommt (maxTime - time)
-* `playerStart`
-* `exitPos`
-* `directCell`
-* `directPrefab`
+* `playerStart` (MazePoint) Position wo der Spieler starten soll (mit 0 beginnend), falls nicht angegeben wird eine zufällige Position gewählt
+* `exitPos` (MazePoint) Position an der der Ausgang entstehen soll (mit 0 beginnend), falls nicht angegeben wird eine zufällige Position gewählt
+* `directCell` (MazePoint);[Tags];(bool) setzen bzw. löschen von Wänden an konkreter Position, markieren als nicht zu generieren durch Lobster (purer Labyrinthgenerator)
+* `directPrefab` 
 
 ### Level Map
 
