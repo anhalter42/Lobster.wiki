@@ -66,6 +66,43 @@ Man kann auch eine Methode des `LevelController`s aufrufen. Dazu nutzt man die A
 
 Hinweis: Da die Zellen zur Optimierung des Levels ggf. deaktiviert werden, muss der letzte Zustand beim aktivieren der Zelle wieder hergestellt werden. Wenn eine Animation "Activate" lief und diese langsam oder Ton abspielte, so sollte man einen Trigger "RestoreActivate" mit entspr. Animation versehen, der den Endzustand der Activate Animation darstellt.
 
+## MultiActivator
+
+    Controlled Behaviors
+      When                   On Trigger Enter oder On Trigger Exit
+      Action                 Activate, Deactivate oder Toggle
+      Behaviour              zu steuerndes Behaviour
+      Delay                  Verzögerung bis Aktion ausgelöst wird in Sekunden
+      Argument               Argument was entspr. des Behaviours genutzt wird (Animator -> SetBool <Argument>)
+      Tags                   Liste von Tags, eins davon muss das auslösende Objekt haben (leer -> alle lösen aus)
+      Is Repeatable          Kann die Aktion wiederholt werden?
+      Is Done                
+      Trigger Count
+    Controlled Objects
+      When                   On Trigger Enter oder On Trigger Exit
+      Action                 Activate, Deactivate oder Toggle
+      Game Object            zu steuerndes Game Objekt
+      Delay                  Verzögerung bis Aktion ausgelöst wird in Sekunden
+      Tags                   Liste von Tags, eins davon muss das auslösende Objekt haben (leer -> alle lösen aus)
+      Is Repeatable          Kann die Aktion wiederholt werden?
+      Is Done
+      Trigger Count
+    Controlled Methods
+      When                   On Trigger Enter oder On Trigger Exit
+      Method                 Name der Methode im levelController
+      Delay                  Verzögerung bis Aktion ausgelöst wird in Sekunden
+      Tags                   Liste von Tags, eins davon muss das auslösende Objekt haben (leer -> alle lösen aus)
+      Is Repeatable          Kann die Aktion wiederholt werden?
+      Is Done
+      Trigger Count
+    Inventory Items
+      Type                   Type des Inventaritems (z.B. "GreenKey")
+      Needed Amount          wie viele muss das Objekt davon haben, damit ausgelöst werden kann
+      Cost Amount            Wenn ausgelöst wurde, wird diese Menge vom Inventar abgezogen
+      Get Amount             Wenn ausgelöst wurde, wird diese Menge dem Inventar hinzugegeben
+
+`Is Done` und `Trigger Count` ist nur zum Debugger. Bitte nicht nutzen.
+
 ## PrefabVariation
 
 Man kann innerhalb einer Prefab reaktivierte Objekte und Behaviours haben. Um davon "Zufällig" welche zu aktivieren, kann man PrefabVariation nutzen. Bsp. Man hat eine Truhe in welcher verschiedene Sachen sein können. Da man aber nicht für jede Kombination eine Prefab bauen möchte kann man einfache die Objekte deaktiviert in die Prefab packen und dann mit PrefabVariation es aussuchen lassen beim Verwenden der Prefab.
