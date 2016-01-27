@@ -36,7 +36,7 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags f√
     Bottom           Wand unten gesetzt
     Forward          Wand vorne gesetzt
     Backward         Wand hinten gesetzt
-    NoLeft           Wand links gesetzt
+    NoLeft           Wand links nicht gesetzt
     NoRight          Wand rechts nicht gesetzt
     NoTop            Wand oben nicht gesetzt
     NoBottom         Wand unten nicht gesetzt
