@@ -7,3 +7,6 @@ Es kann verschiedene Verbindungen der Träume (Level) geben. So kann man aus ein
 * Einkaufscenter mit Regalen als Wände und das Sammeln von Waren -> Ziel: Die Kasse *tatatatammmmm*
 * Wald mit Bäumen und Sträuchern als Wände und Sammeln von Kotspuren -> Ziel: Den Bären erlegen
 * Wiese mit Blumen, Insekten, Sträucher und kleine Bäume als Wände -> Ziel: Finde den Honig
+* Ägypten, Tempel, Pyramide, Ornamente, Fallen
+* Kanalisation
+* Canyon Wüste, Salzwüste, Steine, Steinschlag
