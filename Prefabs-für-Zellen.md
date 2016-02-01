@@ -17,10 +17,11 @@ Bei den Erg채nzungsprefabs kann man noch ein wesentliches Merkmal feststellen. E
 ## PrefabModifier
 
 Hiermit kann die Instanz der Prefab nachtr채glich modifiziert werden.
-Position, Rotation und Scaling.
+Position, Rotation und Scaling. Am besten an das GameObject packen wo es wirken soll. Nicht an das Root GameObject.
 
 ## PrefabConditions (Tag-System)
 
+An das Root GameObject packen!
 Hiermit wird definiert was die Prefab in der Zelle bedeutet und von welchen anderen Faktoren die Prefab abh채ngt. Die wird mittels Tags erreicht.
 `ownTags` definiert welche Tags durch diese Prefab gesetzt werden.
 `mustHaveTags` sind Tags die bereits in der Zelle enthalten sein m체ssen.
@@ -59,6 +60,7 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags f�
 
 ## PrefabWallConditions
 
+An das Root GameObject packen!
 Bedingungen nur f체r Wandprefabs.
 Mit `deleteOpositeWall` kann man ansagen, das wenn diese Wandprefab gesetzt wird, die Wand in der gegen체ber liegenden Zelle nicht gesetzt werden soll. zum Bsp. bei Gitterw채nden, hier w체rde sonst ein Gitter und eine normale Wand gesetzt. Da macht das Gitter eigentlich wenig Sinn.
 
