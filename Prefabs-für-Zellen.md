@@ -110,7 +110,7 @@ Hinweis: Da die Zellen zur Optimierung des Levels ggf. deaktiviert werden, muss 
 `Is Done` und `Trigger Count` ist nur zum Debugger. Bitte nicht nutzen.
 `Controlled Methods`:
 * Toast
-** Toast;<text>;<title>;<display_time_in_s>
+    Toast;<text>;<title>;<display_time_in_s>
 * FocusPlayerForShort
 * FocusPlayer
 * ResetCamera
