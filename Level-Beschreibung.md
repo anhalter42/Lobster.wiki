@@ -6,6 +6,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     //Ganz einfach geht es los
     world	Tutorial
     prefabs	SimpleCactusRocks
+    startupText Find all diamonds
     mazeWidth	5
     mazeHeight	1
     mazeDepth	5
@@ -47,6 +48,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `exitPos` (MazePoint) Position an der der Ausgang entstehen soll (mit 0 beginnend), falls nicht angegeben wird eine zufällige Position gewählt
 * `directCell` (MazePoint);[Tags];(bool) setzen bzw. löschen von Wänden an konkreter Position, markieren als nicht zu generieren durch Lobster (purer Labyrinth Generator). Tags können die Tags wie bei Prefabs sein (Left, Right,...).
 * `directPrefab` 
+* `startupText` text will be displayed on start of level
 
 ### Level Map
 
