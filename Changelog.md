@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.3.2016
+
+* Issue #5 mehrere Prefabnamen mit gleichen Werten in einer Zeile angebbar
+* Vorbereitung für baseOn Cell Beschreibungen `baseOn`.. noch nicht fertig
+
 ## 2.2.2016
 
 * Funktion zum Anzeigen von Text im Spiel, `Toast`.
