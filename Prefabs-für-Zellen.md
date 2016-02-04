@@ -1,7 +1,7 @@
 #  Prefabs für Zellen bauen
 ## Arten von Prefabs
 
-Es gibt ein großen Unterschied bei Prefabs. Jene Prefabs welche für Wände sind und jene die Zusätze und Ergänzungen darstellen.
+Es gibt ein großen Unterschied bei Prefabs. Jene Prefabs welche Wände sind (also ein Wand darstellen) und jene die Zusätze und Ergänzungen darstellen.
 Es gibt 6 Wandarten (ausgehend davon, das man in der Mitte der Zelle steht):
 * Top (Ceiling) - Decke
 * Bottom (Floor) - Fußboden
