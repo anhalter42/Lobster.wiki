@@ -56,6 +56,9 @@ Das zuordnen einer Prefab kann hier ebenfalls mit einer Wahrscheinlichkeit verse
     leftProps		Prop_Torch_R-;5;true
 
 Hier: Setze and der linken Wand mit Wahrscheinlichkeit von 5% eine Fackel.
+Als Vereinfachung kann man mehrere Prefabnamen mit Komma getrennt angeben. Diese haben dann natürlich alle die gleichen Werte.
+
+    bottom              Floor1,Floor2,Floor3,Floor4
 
 Zusammenfassung:
 
