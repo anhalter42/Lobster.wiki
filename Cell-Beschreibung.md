@@ -95,3 +95,24 @@ Mit `audioItem` werden Töne zu Inventarsachen zugeordnet. Die Parameter sind:
     audioItem         <InventarType>;<Audio_Bekommen>;<Audio_Nutzen>;<Audio_Ablegen>
 
 Der InventarType ist der Name des Inventars z.B. `GreenKey`. Die Namen der 3 Audios für "Spieler hat das Ding bekommen", "Spieler benutzt das Ding" und "Spieler legt das Ding wieder ab".
+
+Cell Beschreibungen können auf bestehende Beschreibungen aufbauen. Man kann einen Beschreibung definieren mit audio und Grundwänden usw.. Nun kann man darauf mehrere weitere Beschreibungen definieren, welche ergänzende Properties hinzufügen.
+Mit `BasedOn=` kann auf den Namen einer zuvor definierten Cell Beschreibungen sich bezogen werden. Alle Einstellungen werden von dieser übernommen.
+Bsp:
+    #SimpleWays
+    wayPoints		WayPoint_R-;100;true;3
+    wayPoints		WayPoint_R+;100;true;2
+    wayPoints		WayPoint_B+;100;true;4
+    wayPoints		WayPoint_B-;100;true;5
+
+    #Simple    
+    Package=Dungeon
+    world	Dungeon
+    top				Ceiling
+    bottom			Floor
+    left			Wall_R-
+    right			Wall_R+
+    forward			Wall_B+
+    backward		Wall_B-
+    score			GemScore1;0;false;1;0
+    exit			ExitCylinder
