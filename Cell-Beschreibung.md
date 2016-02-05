@@ -99,6 +99,7 @@ Der InventarType ist der Name des Inventars z.B. `GreenKey`. Die Namen der 3 Aud
 Cell Beschreibungen können auf bestehende Beschreibungen aufbauen. Man kann einen Beschreibung definieren mit audio und Grundwänden usw.. Nun kann man darauf mehrere weitere Beschreibungen definieren, welche ergänzende Properties hinzufügen.
 Mit `BasedOn=` kann auf den Namen einer zuvor definierten Cell Beschreibungen sich bezogen werden. Alle Einstellungen werden von dieser übernommen.
 Bsp:
+
     #SimpleWays
     wayPoints		WayPoint_R-;100;true;3
     wayPoints		WayPoint_R+;100;true;2
@@ -106,6 +107,7 @@ Bsp:
     wayPoints		WayPoint_B-;100;true;5
 
     #Simple    
+    BasedOn=SimpleWays
     Package=Dungeon
     world	Dungeon
     top				Ceiling
