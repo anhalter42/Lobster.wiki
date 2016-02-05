@@ -109,12 +109,12 @@ Bsp:
     #Simple    
     BasedOn=SimpleWays
     Package=Dungeon
-    world	Dungeon
-    top				Ceiling
-    bottom			Floor
-    left			Wall_R-
-    right			Wall_R+
-    forward			Wall_B+
+    world	        Dungeon
+    top			Ceiling
+    bottom		Floor
+    left		Wall_R-
+    right		Wall_R+
+    forward		Wall_B+
     backward		Wall_B-
-    score			GemScore1;0;false;1;0
-    exit			ExitCylinder
+    score		GemScore1;0;false;1;0
+    exit		ExitCylinder
