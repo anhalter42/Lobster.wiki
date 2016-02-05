@@ -1,6 +1,12 @@
 # Changelog
 
-## 4.3.2016
+## 5.2.2016
+
+* `BasedOn` in CellDesc ergänzt, Beschreibungen können nun auf vorhandene Beschreibungen aufbauen und erweitern
+* UI fixes
+* Player Winston im Profile hinzugefügt 
+
+## 4.2.2016
 
 * Issue #5 mehrere Prefabnamen mit gleichen Werten in einer Zeile angebbar
 * Vorbereitung für baseOn Cell Beschreibungen `baseOn`.. noch nicht fertig
