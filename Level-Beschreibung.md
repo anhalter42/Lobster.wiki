@@ -6,7 +6,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     //Ganz einfach geht es los
     world	Tutorial
     prefabs	SimpleCactusRocks
-    startupText Find all diamonds
+    startupText Finde alle Diamanten
     mazeWidth	5
     mazeHeight	1
     mazeDepth	5
