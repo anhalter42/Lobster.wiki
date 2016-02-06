@@ -2,7 +2,12 @@
 
 Dateien:
 
-* text.de.txt
-* text.en.txt
+- `text.de.txt`
+- `text.en.txt`
 
-    Play=Spielen
+#
+
+     Play=Spielen
+     Resume=Fortsetzen
+     Exit=Abbrechen
+
