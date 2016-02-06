@@ -5,6 +5,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     #Tutorial 1
     //Ganz einfach geht es los
     world	Tutorial
+    name        Tutorial 1
     prefabs	SimpleCactusRocks
     startupText Finde alle Diamanten
     mazeWidth	5
@@ -29,9 +30,9 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     groundColor 255,255,255
     groundTexture Sand_Tiling
 
-Das `#` leitet ein Level ein. Dahinter steht der Name des Levels. Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
+Das `#` leitet ein Level ein. Dahinter steht der technische Name des Levels (auf diesen kann sich bezogen werden). Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
-`world` ordnet den Level zu einer Welt zu. Die Welt kann auch aus der Cell Beschreibung kommen. Level Settings übersteuern das aber.
+`world` ordnet den Level zu einer Welt zu. Die Welt kann auch aus der Cell Beschreibung kommen. Level Settings übersteuern das aber. Der `name` ist der Anzeigename für diesen Level. Der Name und die Beschreibung sind übersetzungsrelevant! Siehe Lokalisierung. 
 `mazeWidth, mazeHeight, mazeDepth` (int) legen die Größe des Labyrinths fest. Hinweis: Aktuell sollte nur eine Höhe von 1 genutzt werden. Das Labyrinth wird zwar entspr. groß generiert, aber es gibt noch keine Möglichkeit zwischen den Ebenen zu wechseln.
 
 * `breakWalls` (int) definiert die Chance das Wände zusätzlich eingerissen werden. Damit wird das Labyrinth nicht zu monoton.
@@ -48,7 +49,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `exitPos` (MazePoint) Position an der der Ausgang entstehen soll (mit 0 beginnend), falls nicht angegeben wird eine zufällige Position gewählt
 * `directCell` (MazePoint);[Tags];(bool) setzen bzw. löschen von Wänden an konkreter Position, markieren als nicht zu generieren durch Lobster (purer Labyrinth Generator). Tags können die Tags wie bei Prefabs sein (Left, Right,...).
 * `directPrefab` 
-* `startupText` text will be displayed on start of level
+* `startupText` text wird am Start des Levels angezeigt. (Übersetzungsrelevant! Siehe Lokalisierung)
 
 ### Level Map
 
