@@ -3,7 +3,9 @@
 ## 6.2.2016
 
 * Inventarsystem, `Inventory.txt`
-* Lokalisierung für Sprachen, `Text.German.txt` ...
+* Inventaranzeige, Beispiel GreenKey
+* Lokalisierung für UI + Code, `Text.German.txt` ...
+* Lokalisierung für Levelbeschreibungen
 
 ## 5.2.2016
 
