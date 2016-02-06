@@ -1,10 +1,15 @@
 # Changelog
 
+## 6.2.2016
+
+* Inventarsystem, `Inventory.txt`
+* Lokalisierung für Sprachen, `Text.German.txt` ...
+
 ## 5.2.2016
 
 * `BasedOn` in CellDesc ergänzt, Beschreibungen können nun auf vorhandene Beschreibungen aufbauen und erweitern
 * UI fixes
-* Player Winston im Profile hinzugefügt 
+* Player Winston im PlayerProfile hinzugefügt 
 
 ## 4.2.2016
 
