@@ -13,3 +13,7 @@ Dateien:
      Score=Punkte {0}
 
 # Wie werden Leveltexte übersetzt?
+
+Zur `Levels.txt` muss für jede Sprache eine Datei mit dem Schema `Levels.<Sprache>.txt` (Bsp. `Levels.German.txt`) angelegt werden.
+Hier sollten alle Texte definiert werden, die im Level sind. 
+Am besten sind die Texte aus der `Levels.txt` zu entfernen und in die Sprachdateien zu packen.
