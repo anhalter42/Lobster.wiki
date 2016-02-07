@@ -14,3 +14,13 @@ Um konkrete Rätsel bauen zu könne sollte man "Räume" definieren können die i
 * passend zur Animation Fuß auf Boden?
 * verschiedener Untergrund
 * verschiedene Töne, da sonst zu monoton
+
+### Bewegung von NonPlayer Charakteren (Tiere)
+
+Wie wird ein NonPlayer Charakter gesteuert (es geht hier nicht um Move nach x,y,z)?
+* z.B. Spinnen im Labyrinth
+* Fledermäuse
+
+### Bewegung von NonPlayer Gegnern
+
+Wie werden Gegner gesteuert?
