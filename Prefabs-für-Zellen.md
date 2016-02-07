@@ -56,6 +56,7 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags f√
     rightTorch       Fackel/Licht rechts
     forwardTorch     Fackel/Licht vorne
     backwardTorch    Fackel/Licht hinten
+    Floor            der Boden ist belegt (Teppich, Heu...)
     Door             T√ºr
 
 ## PrefabWallConditions
