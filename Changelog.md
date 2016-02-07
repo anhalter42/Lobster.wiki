@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.2.2016
+
+* ArchDoor Mit Hinge Joint und Ton
+* AudioOnMove Script um bei Bewegung von Objekten Töne zu machen
+* Bei verschiedene Prefabs die Conditions weiter angepasst
+
 ## 6.2.2016
 
 * Inventarsystem, `Inventory.txt`
