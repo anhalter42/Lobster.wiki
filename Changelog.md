@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.2.2016
+
+* LevelSettings `cellDescs` hinzu, damit man spezifisch Cell Beschreibung übersteuern kann
+
 ## 7.2.2016
 
 * ArchDoor Mit Hinge Joint und Ton
