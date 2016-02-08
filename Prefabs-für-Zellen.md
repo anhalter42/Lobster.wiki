@@ -12,6 +12,10 @@ Es gibt 6 Wandarten (ausgehend davon, das man in der Mitte der Zelle steht):
 
 Bei den Ergänzungsprefabs kann man noch ein wesentliches Merkmal feststellen. Ergänzungen, die davon abhängig sind das eine Wand bzw. bestimmte Wände vorhanden sind oder eben genau nicht vorhanden sind und solche die unabhängig von Wänden sind. Diese Abhängigkeit kann man durch das Tag-System definieren.
 
+# Exit Prefabs
+
+Exit sind wir normale Prefabs. Sie werden deaktiviert generiert. Sie müssen sollten eine MultiActivator Component haben, wenn sie bei betreten des Player etwas "abspielen" wollen. Hier wird automatisch der "Exit" Befehl mit hineingeneriert.
+
 # Components an Prefabs
 
 ## PrefabModifier
@@ -69,7 +73,7 @@ Mit `deleteOpositeWall` kann man ansagen, das wenn diese Wandprefab gesetzt wird
 
 Diese Komponente dient zum Auslösen einer Änderung der Prefab. Z.B. das Öffnen einer Tür. Das Entzünden einer Fackel usw.. Das Auslösende Element kann ein TriggerEnter oder TriggerLeave sein. So kann man einen Collider mit `Is Trigger` angehakt am Gameobjekt definieren und entspr. positionieren. Geht der Spieler in den Colliderbereich wird das entspr. Ereignis ausgelöst. Der Activator kann das auf zwei Arten tun. Ist ein Animator am Gameobject so wird der der Trigger `Activate` ausgelöst und damit die entspr. Transition/Animation angestoßen. Die zweite Art ist einfacher. Gibt es ein Kindobjekt (Child) am Prefab mit dem Namen `Activate` so wird dieses aktiviert bzw. deaktiviert. Hat man z.B. ein Point Light in der Prefab mit dem Namen `Activate` und es ist in der Prefab ausgeschaltet, so wird es nun angeschaltet.
 Zusätzlich hat der Activator eine Liste `Behaviours`. Alle Behaviours werden enabled.
-Man kann auch eine Methode des `LevelController`s aufrufen. Dazu nutzt man die Attribute `Level Controller Method` und `Level Controller Method Delay` für ein verzögertes Starten. Z.B. wird beim Exit dort `PlayerHasExitReached` angegeben.
+Man kann auch eine Methode des `LevelController`s aufrufen. Dazu nutzt man die Attribute `Level Controller Method` und `Level Controller Method Delay` für ein verzögertes Starten. 
 
 Hinweis: Da die Zellen zur Optimierung des Levels ggf. deaktiviert werden, muss der letzte Zustand beim aktivieren der Zelle wieder hergestellt werden. Wenn eine Animation "Activate" lief und diese langsam oder Ton abspielte, so sollte man einen Trigger "RestoreActivate" mit entspr. Animation versehen, der den Endzustand der Activate Animation darstellt.
 
