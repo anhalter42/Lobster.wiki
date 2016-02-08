@@ -57,8 +57,8 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `exit` fügt einen Ausgang hinzu
  * Ziellevel oder NEXT, Position im Labyrinth oder leer, Inventaritems oder leer, exit Prefab oder leer
 
-    exit        <levelName>|NEXT;[<point>];[<item1>[:<item1_count>],...];[<prefab>]
-    exit        Tutorial.Tutorial1;3,0,3;GreenKey,YellowKey:2;PortalExit
+    exit        <levelName>|NEXT;[<point>];[<item1>[:<item1_count_needed>:<item1_count_cost>:<item1_count_get>],...];[<prefab>]
+    exit        Tutorial.Tutorial1;3,0,3;GreenKey,YellowKey:2:2:0,Diamond:0:0:100;PortalExit
 
 ### Idee Level Map oder Räume
 
