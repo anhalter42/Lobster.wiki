@@ -5,6 +5,7 @@
 * LevelSettings `cellDescs` hinzu, damit man spezifisch Cell Beschreibung übersteuern kann
 * `deathLevel` in LevelSettings ergänzt (noch ohne Auswertung)
 * `exit` in LevelSettings ergänzt
+* Exit Prefabs werden automatisch mit den "Exit" Befehl bestückt. Sie sollten es nicht mehr selbst haben. Sie sollten eine MultiActivator Component haben
 
 ## 7.2.2016
 
