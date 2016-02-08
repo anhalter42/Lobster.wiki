@@ -31,7 +31,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     groundTexture Sand_Tiling
     cellDescs	bottom	Cactus/CFloor_Grass
     cellDescs	bottom	Cactus/CFloor_Sand;0
-    exit        <levelName>|NEXT;[<point>];[<item1>[:<item1_count>],...];[<prefab>]
+    exit        NEXT
 
 Das `#` leitet ein Level ein. Dahinter steht der technische Name des Levels (auf diesen kann sich bezogen werden). Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
