@@ -14,6 +14,7 @@ Um konkrete Rätsel bauen zu könne sollte man "Räume" definieren können die i
 * passend zur Animation Fuß auf Boden?
 * verschiedener Untergrund
 * verschiedene Töne, da sonst zu monoton
+* http://answers.unity3d.com/questions/11486/footstep-sounds-when-walking.html
 
 ### Bewegung von NonPlayer Charakteren (Tiere)
 
