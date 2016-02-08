@@ -3,7 +3,8 @@
 ## 8.2.2016
 
 * LevelSettings `cellDescs` hinzu, damit man spezifisch Cell Beschreibung übersteuern kann
-* `deathLevel` in LevelSettings ergänzt
+* `deathLevel` in LevelSettings ergänzt (noch ohne Auswertung)
+* `exit` in LevelSettings ergänzt
 
 ## 7.2.2016
 
