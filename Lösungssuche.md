@@ -2,6 +2,9 @@
 
 ### Kürzesten Weg im Labyrinth zwischen zwei Punkten suchen
 
+* Weg im Labyrinth suchen
+* Berücksichtigung von Besonderheiten, wie vom Spieler zerstörbare Wände, verschlossene Türen
+
 ### Definition von Räumen
 
 Um konkrete Rätsel bauen zu könne sollte man "Räume" definieren können die in das Labyrinth eingesetzt werden können.
