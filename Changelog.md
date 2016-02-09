@@ -4,7 +4,8 @@
 
 * `playerProtectionTime` hinzu
 * `lives` hinzu
-* ActivatePlayerProtection hinzu in LevelController
+* (De)ActivatePlayerProtection hinzu in LevelController
+* PlayerDied + Death hinzu
 
 ## 8.2.2016
 
