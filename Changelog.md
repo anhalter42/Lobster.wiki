@@ -1,5 +1,10 @@
 # Changelog
 
+## 9.2.2016
+
+* `playerProtectionTime` hinzu
+* ActivatePlayerProtection hinzu in LevelController
+
 ## 8.2.2016
 
 * LevelSettings `cellDescs` hinzu, damit man spezifisch Cell Beschreibung übersteuern kann
