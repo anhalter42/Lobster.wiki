@@ -3,6 +3,7 @@
 ## 9.2.2016
 
 * `playerProtectionTime` hinzu
+* `lives` hinzu
 * ActivatePlayerProtection hinzu in LevelController
 
 ## 8.2.2016
