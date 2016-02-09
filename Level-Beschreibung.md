@@ -16,6 +16,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     breakWalls	0
     scoreForExit	20
     maxTime	0
+    playerProtectionTime   10
     directCell	3,0,3;Left,Forward,Right;false
     directPrefab	ChestGreen_B+;3,0,3
     dayLight    0.75
@@ -59,6 +60,8 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 
     exit        <levelName>|NEXT;[<point>];[<item1>[:<item1_count_needed>:<item1_count_cost>:<item1_count_get>],...];[<prefab>]
     exit        Tutorial.Tutorial1;3,0,3;GreenKey,YellowKey:2:2:0,Diamond:0:0:100;PortalExit
+
+* `playerProtectionTime` ist die Zeit die der Spieler keinen Schaden nehmen kann (nach Tot)
 
 ### Idee Level Map oder Räume
 
