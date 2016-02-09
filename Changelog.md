@@ -6,6 +6,7 @@
 * `lives` hinzu
 * (De)ActivatePlayerProtection hinzu in LevelController
 * PlayerDied + Death hinzu
+* einfaches Game Over hinzu
 
 ## 8.2.2016
 
