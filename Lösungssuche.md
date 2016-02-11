@@ -22,6 +22,13 @@ Auch die Frage wo definiert man das:
 * In eigenem Editor im Spiel
 * Definition in einer Datei/Asset ähnlich `Levels.txt`
 
+    object x Todesfalle                  // neues object "x" aud Prefab "Todesfalle"
+    object y ZeitSchalter                // neues object "y" aud Prefab "ZeitSchalter"
+    modify y SwitchObject x              // setze Eigenschaft "SwitchObject" von "y" auf object "x"
+    modify y TurnTime 20                 // setze Eigenschaft "TurnTime" von "y" auf "20"
+    distance x y 5 10                    // Abstand zwischen "x" und "y" sollte zwischen 5 bis 10 Wegschritten (Zellen) liegen
+    
+
 ### Fußschritte sollten Töne machen
 
 * passend zur Animation Fuß auf Boden?
