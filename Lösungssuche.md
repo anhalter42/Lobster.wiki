@@ -7,10 +7,20 @@
 
 ### Definition von Räumen
 
-Um konkrete Rätsel bauen zu könne sollte man "Räume" definieren können die in das Labyrinth eingesetzt werden können.
+Um konkrete Rätsel/Umgebung bauen zu könne sollte man "Räume" definieren können die in das Labyrinth eingesetzt werden können.
 * Definition in Unity mit Editor Plugin?
 * Definition in eigenen Editor im Spiel (später für Leveldesigner verwendbar?)
 * Definition in Datei/Asset ähnlich `Levels.txt`
+
+### Definition von Rätseln
+
+Man sollte Rätsel definieren können der Form, in der Art "Hier ist Falle/Sperre etc. und woanders Schalter zum aktivieren/deaktivieren". Dies ist Abhängig von dem Weg durchs Labyrinth. Auch können sich Rätsel gewollt und ungewollt beeinflussen. Z.B. Falle bleibt nach betätigen eines Schalters 2min aus.. wenn auf dem Weg ein weiteres Rätsel liegt ist das nicht immer durchführbar, da man ggf. mehr als 2min dafür braucht.
+
+Auch die Frage wo definiert man das:
+
+* In Unity Editor
+* In eigenem Editor im Spiel
+* Definition in einer Datei/Asset ähnlich `Levels.txt`
 
 ### Fußschritte sollten Töne machen
 
