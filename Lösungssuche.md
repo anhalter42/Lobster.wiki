@@ -22,6 +22,8 @@ Auch die Frage wo definiert man das:
 * In eigenem Editor im Spiel
 * Definition in einer Datei/Asset ähnlich `Levels.txt`
 
+#
+
     object x Todesfalle                  // neues object "x" aud Prefab "Todesfalle"
     object y ZeitSchalter                // neues object "y" aud Prefab "ZeitSchalter"
     modify y SwitchObject x              // setze Eigenschaft "SwitchObject" von "y" auf object "x"
