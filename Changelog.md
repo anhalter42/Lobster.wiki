@@ -1,5 +1,10 @@
 # Changelog
 
+## 11.2.2016
+
+* Sprachauswahl hinzu
+* erste Stories hinzu
+
 ## 9.2.2016
 
 * `playerProtectionTime` hinzu
