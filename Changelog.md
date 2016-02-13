@@ -1,5 +1,10 @@
 # Changelog
 
+## 13.2.2016
+
+* TodesLevel (Lava) Designed
+* Death Mode und Steuerung (noch nicht fertig)
+
 ## 11.2.2016
 
 * Sprachauswahl hinzu
