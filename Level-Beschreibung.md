@@ -34,6 +34,7 @@ Ein Level beschreibt die Größe und das Verhalten im Labyrinth.
     cellDescs	bottom	Cactus/CFloor_Grass
     cellDescs	bottom	Cactus/CFloor_Sand;0
     exit        NEXT
+    deathLevel  Death.Level 1
 
 Das `#` leitet ein Level ein. Dahinter steht der technische Name des Levels (auf diesen kann sich bezogen werden). Die Zeichen `//` stellen eine Beschreibung des Levels dar. Es können mehrere `//` Zeilen angegeben werden.
 Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses Level genutzt werden soll.
@@ -64,6 +65,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 
 * `playerProtectionTime` (float) ist die Zeit in Sekunden die der Spieler keinen Schaden nehmen kann (nach Tot)
 * `lives` (int) Anzahl Leben in diesen Level
+* `deathLevel` (string) Name des Levels das absolviert werden muss wenn keine Leben mehr übrig (Worldname.Levelname)
 
 ### Idee Level Map oder Räume
 
