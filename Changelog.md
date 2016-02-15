@@ -3,6 +3,7 @@
 ## 15.2.2016
 
 * `isVisible` in LevelSettings
+* UI Navigation fixes
 
 ## 14.2.2016
 
