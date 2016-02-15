@@ -66,6 +66,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `playerProtectionTime` (float) ist die Zeit in Sekunden die der Spieler keinen Schaden nehmen kann (nach Tot)
 * `lives` (int) Anzahl Leben in diesen Level
 * `deathLevel` (string) Name des Levels das absolviert werden muss wenn keine Leben mehr übrig (Worldname.Levelname)
+* `isVisible` (bool) sagt an ob das Level in der Weltübersicht/Auswahl erscheint.. Todeslevel können so ausgeblendet werden
 
 ### Idee Level Map oder Räume
 
