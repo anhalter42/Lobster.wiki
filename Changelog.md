@@ -1,5 +1,9 @@
 # Changelog
 
+## 15.2.2016
+
+* `isVisible` in LevelSettings
+
 ## 14.2.2016
 
 * Todeslevel eingebaut und Rückkehr ins Level
