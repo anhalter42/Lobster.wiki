@@ -1,5 +1,9 @@
 # Changelog
 
+## 16.2.2016
+
+* Bugfix nach Todes Level Game Over
+
 ## 15.2.2016
 
 * `isVisible` in LevelSettings
