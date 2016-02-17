@@ -1,5 +1,9 @@
 # Changelog
 
+## 17.2.2016
+
+* FPS Anzeige im Spiel (noch ohne Option für Anzeige an/aus)
+
 ## 16.2.2016
 
 * Bugfix nach Todes Level Game Over
