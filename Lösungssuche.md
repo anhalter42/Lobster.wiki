@@ -37,6 +37,8 @@ Auch die Frage wo definiert man das:
 * verschiedener Untergrund
 * verschiedene Töne, da sonst zu monoton
 * http://answers.unity3d.com/questions/11486/footstep-sounds-when-walking.html
+* Tag System der Cell Prefabs könnten Tags für Audio Charakteristik enthalten
+ * da klar ist in welcher Zelle der Spieler/Objekt ist kann ermittelt werden was der Untergrund ist für die Schritte
 
 ### Bewegung von NonPlayer Charakteren (Tiere)
 
