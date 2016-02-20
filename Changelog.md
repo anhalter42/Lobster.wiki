@@ -4,6 +4,7 @@
 
 * GameOptions eingeführt zum Speichern einfacher Einstellungen wie Lautstärke und FPS Anzeige (Taste F)
 * Daten im Profile werden jetzt übernommen (Alter, Name) Issue #8
+* Inventaranzeige begonnen, Items werden entspr. angezeigt. Es fehlt noch die Anzeige der Anzahl von dem Item
 
 ## 17.2.2016
 
