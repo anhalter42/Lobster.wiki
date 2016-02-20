@@ -2,7 +2,7 @@
 
 ## 20.2.2016
 
-* GameOptions eingeführt zum Speichern einfacher Einstellungen wie Lautstärke und FPS Anzeige
+* GameOptions eingeführt zum Speichern einfacher Einstellungen wie Lautstärke und FPS Anzeige (Taste F)
 * Daten im Profile werden jetzt übernommen (Alter, Name) Issue #8
 
 ## 17.2.2016
