@@ -3,6 +3,7 @@
 ## 21.2.2016
 
 * UI Test mit Icons an Buttons (Play, Pause, Stop)
+* Particle Effect Texturen hinzu
 
 ## 20.2.2016
 
