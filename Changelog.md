@@ -1,5 +1,9 @@
 # Changelog
 
+## 24.2.2016
+
+* Size für Prefabs, damit können größere Prefabs in größere Zellen gebaut werden
+
 ## 21.2.2016
 
 * UI Test mit Icons an Buttons (Play, Pause, Stop)
