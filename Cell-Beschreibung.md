@@ -5,6 +5,7 @@ Dazu werden Prefabs (Schablonen) benutzt die sich im Ordner Resources/Prefabs li
 
     #Simple
     Package=Dungeon
+    prefabSize	1,1,1
     world	Dungeon
     top				Ceiling
     bottom			Floor
@@ -64,6 +65,8 @@ Zusammenfassung:
 
     Zellbereichsname    PrefabName;Wahrscheinlichkeit_in_%;Wand_notwendig;Anzahl_Punkte;Anzahl_Leben
     string    string;int;bool;int;int
+
+Mit `prefabSize` kann die Größe/Dimension einer Zelle und damit auch der hier definierten Prefabs eingestellt werden. Standard ist 1,1,1. Das bedeutet eine Zelle hat die Dimension 1x1x1. Wenn man 2,1,2 einstellt, ist eine Zelle doppelt so breit und doppelt so tief, aber genauso hoch.
 
 ### Audio Bereich
 
