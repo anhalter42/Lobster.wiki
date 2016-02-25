@@ -1,5 +1,10 @@
 # Changelog
 
+## 25.2.2016
+
+* Bugfix maxTime Auswertung und Bonusberechnung
+* Player Position bei Levelstart verbessert
+
 ## 24.2.2016
 
 * Size für Prefabs, damit können größere Prefabs in größere Zellen gebaut werden
