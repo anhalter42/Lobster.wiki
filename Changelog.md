@@ -1,5 +1,10 @@
 # Changelog
 
+## 28.2.2016
+
+* Issue #10 fixed
+* Inventarsystem UI Anzeige weiter entwickelt
+
 ## 25.2.2016
 
 * Bugfix maxTime Auswertung und Bonusberechnung
