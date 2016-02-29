@@ -5,6 +5,7 @@
 * Issue #10 fixed
 * Inventarsystem UI Anzeige weiter entwickelt
 * Schaden (DamageData) wird per default nur noch einmal abgezogen
+* Alter von Component PrefabCondition wird ausgewertet
 
 ## 25.2.2016
 
