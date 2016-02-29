@@ -1,0 +1,16 @@
+Erste Entwurf für eine mögliche Ordnerstruktur. 
+  Root
+  _Scenes
+  _Scripts
+  Ressources
+  CommonFiles
+  <Themename>
+    Audio
+      Prefab
+        <Prefabcategory1(ex. Arches)>
+        <Prefabcategory2(ex. Props)>
+        ...
+      Materials
+      Textures
+      Meshes
+    Shaders
