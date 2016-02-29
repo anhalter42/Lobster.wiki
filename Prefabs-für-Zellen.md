@@ -63,6 +63,8 @@ Es gibt Tags die durch die Zelle selbst gesetzt werden. Das sind die Wandtags f�
     Floor            der Boden ist belegt (Teppich, Heu...)
     Door             Tür
 
+Durch `Min Age` und `Max Age` kann eingestellt werden für welches Alter diese Prefab geeignet ist. Standard ist 0 - 999 ;-)
+
 ## PrefabWallConditions
 
 An das Root GameObject packen!
