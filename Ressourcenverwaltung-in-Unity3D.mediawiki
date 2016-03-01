@@ -14,3 +14,30 @@ Erste Entwurf für eine mögliche Ordnerstruktur.
       Textures
       Meshes
     Shaders
+
+weiterer Vorschlag:
+
+    Root
+        _Scenes                    Top
+        _Scripts                   Top
+        Audio                      Top
+        Prefab                     Top
+        Meshes                     Top
+        Materials                  Top
+        Shaders                    Top
+        <Theme>
+            Audio                  Theme
+            Prefab                 Theme
+            Meshes                 Theme
+            Materials              Theme
+            Shaders                Theme
+        Resources
+            Audio                  Referenzierbar
+            Prefab                 Referenzierbar
+            Textures               Referenzierbar
+            <Theme>
+                Audio              Referenzierbar Theme
+                Prefab             Referenzierbar Theme
+                Textures           Referenzierbar Theme
+
+Auf Level "Top" ist alles unspezifisches was im Spiel gebraucht wird aber nicht durch Levels/Cell Beschreibung referenziert werden muss. Für Level "Theme" gilt das auch nur ist es hier spezifisch zu einen Theme und nicht allgemein zu Verwenden. Die Level "Referenzierbar" und "Referenzierbar Theme" ist genauso aufgebaut nur sind hier Sachen drinne die aus den Beschreibungen zu Level und Cell referenziert werden sollen.
