@@ -21,14 +21,18 @@ weiterer Vorschlag:
         _Scenes                    Top
         _Scripts                   Top
         Audio                      Top
+        Animations                 Top
         Prefab                     Top
         Meshes                     Top
+        Models                     Top
         Materials                  Top
         Shaders                    Top
         <Theme>
             Audio                  Theme
+            Animations             Theme
             Prefab                 Theme
             Meshes                 Theme
+            Models                 Theme
             Materials              Theme
             Shaders                Theme
         Resources
@@ -39,5 +43,6 @@ weiterer Vorschlag:
                 Audio              Referenzierbar Theme
                 Prefab             Referenzierbar Theme
                 Textures           Referenzierbar Theme
+        Zusatz                     Zusatz
 
-Auf Level "Top" ist alles unspezifisches was im Spiel gebraucht wird aber nicht durch Levels/Cell Beschreibung referenziert werden muss. Für Level "Theme" gilt das auch nur ist es hier spezifisch zu einen Theme und nicht allgemein zu Verwenden. Die Level "Referenzierbar" und "Referenzierbar Theme" ist genauso aufgebaut nur sind hier Sachen drinne die aus den Beschreibungen zu Level und Cell referenziert werden sollen.
+Auf Level "Top" ist alles unspezifisches was im Spiel gebraucht wird aber nicht durch Levels/Cell Beschreibung referenziert werden muss. Für Level "Theme" gilt das auch nur ist es hier spezifisch zu einen Theme und nicht allgemein zu Verwenden. Die Level "Referenzierbar" und "Referenzierbar Theme" ist genauso aufgebaut nur sind hier Sachen drinne die aus den Beschreibungen zu Level und Cell referenziert werden sollen. In "Zusatz" können Sachen rein die noch nicht in die Struktur aufgeteilt sind. Am Ende sollte dieser Ordner entfallen bzw. leer sein.
