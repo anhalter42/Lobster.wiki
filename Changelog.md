@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2016
+
+* Neue Ordnerstruktur begonnen
+* Roter und Goldener Schlüssel in Kiste und Inventar hinzugefügt
+
 ## 28.2.2016
 
 * Issue #10 fixed
