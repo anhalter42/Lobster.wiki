@@ -1,5 +1,18 @@
 # Changelog
 
+## 13.3.2016
+
+* CellComponent erhält Bounding Boxes für alle Unterobjekte, damit kann nun entschieden werden ob es Überlappungen gibt (nur AABB (Box))
+* PrefabConditions hat Eigenschaft checkMeshBounds die auch ausgewertet wird
+** nun kann beim Einfügen eines Objektes geprüft werden ob es auch "reinpasst"
+* CellComponentEditor fügt Debugoptionen für Bounding Boxes hinzu
+** Auf CellObjekt stehen, dann hat man im Inspector MeshComponent einige Optionen
+
+## 10.3.2016
+
+* Ordner Ressourcen umstrukturiert, Themes in einzelne Ordner
+** Pfade in Levels.txt + CellDescs.txt werden entspr. interpretiert
+
 ## 3.3.2016
 
 * weiter an Ordnerstruktur gearbeitet
