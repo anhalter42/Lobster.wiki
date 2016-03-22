@@ -1,5 +1,9 @@
 # Changelog
 
+## 17.3.2016
+
+* Update auf Unity Version 5.3.4f1
+
 ## 13.3.2016
 
 * CellComponent erhält Bounding Boxes für alle Unterobjekte, damit kann nun entschieden werden ob es Überlappungen gibt (nur AABB (Box))
