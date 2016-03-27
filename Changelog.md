@@ -1,5 +1,12 @@
 # Changelog
 
+## 27.3.2016
+
+* Mini Map
+* LevelController hält komplette Map Texture zu Debugzwecken
+* MapModifier für Prefabs um eine Darstellung auf der Map zu erhalten
+ * in Arch, Chest, Exit eingebaut
+
 ## 17.3.2016
 
 * Update auf Unity Version 5.3.4f1
