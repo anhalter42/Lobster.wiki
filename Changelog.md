@@ -1,5 +1,10 @@
 # Changelog
 
+## 28.3.2016
+
+* Mini Map bug fixes + texture mode
+* Map Modifier mit texture mode und "show only if player was here"
+
 ## 27.3.2016
 
 * Mini Map
