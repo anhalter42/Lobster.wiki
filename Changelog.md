@@ -1,5 +1,11 @@
 # Changelog
 
+## 29.3.2016
+
+* Mini Map performance Verbesserung, smooth movement 
+* Maze mit Changed Event versehen
+* 2x2 Dungeon Theme BugFixes mit Exit
+
 ## 28.3.2016
 
 * Mini Map bug fixes + texture mode
