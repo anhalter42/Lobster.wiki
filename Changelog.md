@@ -1,5 +1,9 @@
 # Changelog
 
+## 30.3.2016
+
+* Maze Algorithmus Erklärung in extra Scene.. Auf Haupt Seite bei About erreichbar.
+
 ## 29.3.2016
 
 * Mini Map performance Verbesserung, smooth movement 
