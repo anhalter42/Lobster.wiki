@@ -1,5 +1,11 @@
 # Changelog
 
+## 31.3.2016
+
+* Maze Algo Seite verbessert (Break Walls hinzu usw.)
+* Maze BugFixes 
+* TextureUtils BugFixes DrawRect + DrawMazeCell
+
 ## 30.3.2016
 
 * Maze Algorithmus Erklärung in extra Scene.. Auf Haupt Seite bei About erreichbar.
