@@ -3,6 +3,7 @@
 ## 30.3.2016
 
 * Maze Algorithmus Erklärung in extra Scene.. Auf Haupt Seite bei About erreichbar.
+ * Break Walls noch nicht vollständig integriert
 
 ## 29.3.2016
 
