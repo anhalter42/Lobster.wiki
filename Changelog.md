@@ -5,6 +5,8 @@
 * Maze Algo Seite verbessert (Break Walls hinzu usw.)
 * Maze BugFixes 
 * TextureUtils BugFixes DrawRect + DrawMazeCell
+* Beim Prefab Auswählen für die Zellen werden nun im Vorfeld die Tag-Bedingungen geprüft.
+ * dadurch können auch Prefabs für Wände Bedingungen enthalten
 
 ## 30.3.2016
 
