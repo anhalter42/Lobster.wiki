@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.2016
+
+* Auf Maze Algo Seite Wegfinge Anzeige hinzu 
+
 ## 31.3.2016
 
 * Maze Algo Seite verbessert (Break Walls hinzu usw.)
