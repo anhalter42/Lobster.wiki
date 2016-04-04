@@ -2,7 +2,7 @@
 
 ## 1.4.2016
 
-* Auf Maze Algo Seite Wegfinge Anzeige hinzu 
+* Auf Maze Algo Seite Wegfinde Anzeige hinzu 
 
 ## 31.3.2016
 
