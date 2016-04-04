@@ -5,6 +5,8 @@
 * Weg im Labyrinth suchen
 * Berücksichtigung von Besonderheiten, wie vom Spieler zerstörbare Wände, verschlossene Türen
 
+* aktuelle Lösung ist eine Implementierung des Floyd Algorithmus. Aktuelle wird jede "Kante" (Zelle mit Verbindung zur nächsten) gleich gewichtet mit 1.Es wird mit float gearbeitet, damit später auch andere Gewichte (zerstörbare Wände, Fallen usw.) hinzugenommen werden können.
+
 ### Definition von Räumen
 
 Um konkrete Rätsel/Umgebung bauen zu könne sollte man "Räume" definieren können die in das Labyrinth eingesetzt werden können.
