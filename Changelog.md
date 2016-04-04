@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.4.2016
+
+* Weg-Finde-Algo für kürzesten Weg implementiert. Wird für die Exits WayPoints und auf "Über" Seite genutzt.
+
 ## 1.4.2016
 
 * Auf Maze Algo Seite Wegfinde Anzeige hinzu 
