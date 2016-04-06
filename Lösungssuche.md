@@ -6,6 +6,7 @@
 * Berücksichtigung von Besonderheiten, wie vom Spieler zerstörbare Wände, verschlossene Türen
 
 * aktuelle Lösung ist eine Implementierung des Floyd Algorithmus. Aktuelle wird jede "Kante" (Zelle mit Verbindung zur nächsten) gleich gewichtet mit 1.Es wird mit float gearbeitet, damit später auch andere Gewichte (zerstörbare Wände, Fallen usw.) hinzugenommen werden können.
+ * http://www.iti.fh-flensburg.de/lang/algorithmen/graph/shortest-paths.htm
 
 ### Definition von Räumen
 
