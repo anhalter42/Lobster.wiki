@@ -1,5 +1,10 @@
 # Changelog
 
+## 9.4.2016
+
+* in Level Settings cellScore hinzu um zu definieren welche Score Objekte automatisch erzeugt werden sollen
+* Score 1 in jeder Zelle wird nicht mehr generiert
+
 ## 4.4.2016
 
 * Weg-Finde-Algo für kürzesten Weg implementiert. Wird für die Exits WayPoints und auf "Über" Seite genutzt.
