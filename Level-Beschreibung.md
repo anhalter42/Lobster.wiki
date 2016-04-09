@@ -67,7 +67,7 @@ Die Anweisung `prefabs` (string) definiert welche Cell Beschreibung für dieses 
 * `lives` (int) Anzahl Leben in diesen Level
 * `deathLevel` (string) Name des Levels das absolviert werden muss wenn keine Leben mehr übrig (Worldname.Levelname)
 * `isVisible` (bool) sagt an ob das Level in der Weltübersicht/Auswahl erscheint.. Todeslevel können so ausgeblendet werden
-* `cellScore` <score(int)>;<probability(int)> kann man in die Zellen Score generieren lassen mit entspr. Wahrscheinlichkeit
+* `cellScore    <score(int)>;<probability(int)>` kann man in die Zellen Score generieren lassen mit entspr. Wahrscheinlichkeit
     cellScore     1;100
 
 ### Idee Level Map oder Räume
