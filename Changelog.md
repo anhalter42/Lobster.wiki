@@ -1,5 +1,9 @@
 # Changelog
 
+## 11.4.2016
+
+* Maze Algo Seite mit Panel Animation versehen
+
 ## 9.4.2016
 
 * in Level Settings cellScore hinzu um zu definieren welche Score Objekte automatisch erzeugt werden sollen
