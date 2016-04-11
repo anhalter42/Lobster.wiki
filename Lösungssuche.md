@@ -27,8 +27,8 @@ Auch die Frage wo definiert man das:
 
 #
 
-    object x Todesfalle                  // neues object "x" aud Prefab "Todesfalle"
-    object y ZeitSchalter                // neues object "y" aud Prefab "ZeitSchalter"
+    object x Todesfalle                  // neues object "x" aus Prefab "Todesfalle"
+    object y ZeitSchalter                // neues object "y" aus Prefab "ZeitSchalter"
     modify y SwitchObject x              // setze Eigenschaft "SwitchObject" von "y" auf object "x"
     modify y TurnTime 20                 // setze Eigenschaft "TurnTime" von "y" auf "20"
     distance x y 5 10                    // Abstand zwischen "x" und "y" sollte zwischen 5 bis 10 Wegschritten (Zellen) liegen
