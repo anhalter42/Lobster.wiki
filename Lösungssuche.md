@@ -1,4 +1,4 @@
-# Liste der Themen, wo noch Lösungen gesucht werden
+# Liste der Themen zu denen noch Lösungen gesucht werden
 
 ### Kürzesten Weg im Labyrinth zwischen zwei Punkten suchen
 
