@@ -1,5 +1,9 @@
 # Changelog
 
+## 17.4.2016
+
+* Erster Versuch für Prefabs Sprites in Top Ansicht zu erstellen für Map und LevelEditor
+
 ## 11.4.2016
 
 * Maze Algo Seite mit Panel Animation versehen
