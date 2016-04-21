@@ -1,5 +1,10 @@
 # Changelog
 
+## 21.4.2016
+
+* Sprites in Top Ansicht Generator
+* Sprites Ordner in den Themes
+
 ## 17.4.2016
 
 * Erster Versuch für Prefabs Sprites in Top Ansicht zu erstellen für Map und LevelEditor
